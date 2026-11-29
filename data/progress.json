@@ -1,5 +1,5 @@
 {
-  "generated_at": 1795935751,
+  "generated_at": 1795957353,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -116,8 +116,8 @@
       "series_title": "Fate/stay night: Unlimited Blade Works",
       "series_id": "fatestay_night_unlimited_blade_works",
       "chapter": "40.5",
-      "stage": "Translating",
-      "stage_key": "TL",
+      "stage": "Translation Checking",
+      "stage_key": "TLC",
       "since": "November 29, 2026",
       "cover": "assets/covers/fatestay_night_unlimited_blade_works.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfVW5saW1pdGVkX0JsYWRlX1dvcmtzLmpzb24/"
@@ -237,8 +237,8 @@
       "series_title": "Fate/Grand Order -turas réalta-",
       "series_id": "fategrand_order_turas_réalta_",
       "chapter": "107",
-      "stage": "Translation Checking",
-      "stage_key": "TLC",
+      "stage": "Proofreading",
+      "stage_key": "PR",
       "since": "November 29, 2026",
       "cover": "assets/covers/fategrand_order_turas_réalta_.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX3R1cmFzX3LDqWFsdGFfLmpzb24/"
@@ -381,8 +381,8 @@
       "series_id": "mahoyodna1",
       "chapter": "4",
       "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "",
+      "stage_key": "PR_MERGE",
+      "since": "November 29, 2026",
       "cover": "assets/covers/witch_on_the_holy_night_comic_anthology_dna_1.webp",
       "cubari_series_url": ""
     },
@@ -545,8 +545,8 @@
       "series_title": "Witch on the Holy Night - Comic Anthology DNA 2",
       "series_id": "mahoyodna2",
       "chapter": "5",
-      "stage": "Translation Checking",
-      "stage_key": "TLC",
+      "stage": "Proofreading",
+      "stage_key": "PR",
       "since": "November 29, 2026",
       "cover": "assets/covers/witch_on_the_holy_night_comic_anthology_dna_2.webp",
       "cubari_series_url": ""
@@ -1304,9 +1304,9 @@
       "series_title": "Lunar Legend Tsukihime",
       "series_id": "tsukihime",
       "chapter": "47",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "",
+      "stage": "Translation Checking",
+      "stage_key": "TLC",
+      "since": "November 29, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },
