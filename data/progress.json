@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796007751,
+  "generated_at": 1796036550,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -116,8 +116,8 @@
       "series_title": "Fate/stay night: Unlimited Blade Works",
       "series_id": "fatestay_night_unlimited_blade_works",
       "chapter": "40.5",
-      "stage": "Translation Checking",
-      "stage_key": "TL_MERGE",
+      "stage": "Proofreading",
+      "stage_key": "PR",
       "since": "November 30, 2026",
       "cover": "assets/covers/fatestay_night_unlimited_blade_works.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfVW5saW1pdGVkX0JsYWRlX1dvcmtzLmpzb24/"
@@ -336,8 +336,8 @@
       "series_title": "Fate/Samurai Remnant",
       "series_id": "fatesamurai_remnant",
       "chapter": "5.1",
-      "stage": "Translating",
-      "stage_key": "TL",
+      "stage": "Translation Checking",
+      "stage_key": "TLC",
       "since": "November 30, 2026",
       "cover": "assets/covers/fatesamurai_remnant.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVNhbXVyYWlfUmVtbmFudC5qc29u/"
@@ -1316,8 +1316,8 @@
       "series_id": "tsukihime",
       "chapter": "47",
       "stage": "Translation Checking",
-      "stage_key": "TLC",
-      "since": "November 29, 2026",
+      "stage_key": "TL_MERGE",
+      "since": "November 30, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },
