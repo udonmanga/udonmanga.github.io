@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796036550,
+  "generated_at": 1796076151,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -336,9 +336,9 @@
       "series_title": "Fate/Samurai Remnant",
       "series_id": "fatesamurai_remnant",
       "chapter": "5.1",
-      "stage": "Translation Checking",
-      "stage_key": "TLC",
-      "since": "November 30, 2026",
+      "stage": "Proofreading",
+      "stage_key": "PR",
+      "since": "December 1, 2026",
       "cover": "assets/covers/fatesamurai_remnant.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVNhbXVyYWlfUmVtbmFudC5qc29u/"
     },
@@ -1315,8 +1315,8 @@
       "series_title": "Lunar Legend Tsukihime",
       "series_id": "tsukihime",
       "chapter": "47",
-      "stage": "Translation Checking",
-      "stage_key": "TL_MERGE",
+      "stage": "Proofreading",
+      "stage_key": "PR",
       "since": "November 30, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
