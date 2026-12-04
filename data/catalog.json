@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796384750,
+  "generated_at": 1796388162,
   "site": {
     "name": "UMD Translations",
     "subtitle": "Translations of Type-Moon Works",
@@ -11,6 +11,17 @@
     "reddit_url": "https://www.reddit.com/user/UdonSamurai/"
   },
   "latest_releases": [
+    {
+      "series_id": "melty_blood_type_lumina_piece_in_paradise",
+      "series_title": "Melty Blood: Type Lumina Piece in Paradise",
+      "chapter_number": "024.7",
+      "chapter_label": "Chapter 24.7",
+      "chapter_title": "",
+      "released_at": 1796388120,
+      "released_display": "December 4, 2026",
+      "cover": "assets/covers/melty_blood_type_lumina_piece_in_paradise.webp",
+      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWVsdHlfQmxvb2RfVHlwZV9MdW1pbmFfUGllY2VfaW5fUGFyYWRpc2UuanNvbg/024.7/"
+    },
     {
       "series_id": "fategrand_order_epic_of_remnant_shinjuku",
       "series_title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
@@ -109,20 +120,29 @@
       "released_display": "November 2, 2026",
       "cover": "assets/covers/fategrand_order_turas_réalta_.webp",
       "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX3R1cmFzX3LDqWFsdGFfLmpzb24/099/"
-    },
-    {
-      "series_id": "witch_on_the_holy_night_witch_records",
-      "series_title": "Witch on the Holy Night: Witch Records",
-      "chapter_number": "1",
-      "chapter_label": "Chapters 1–3",
-      "chapter_title": "",
-      "released_at": 1791684000,
-      "released_display": "October 11, 2026",
-      "cover": "assets/covers/witch_on_the_holy_night_witch_records.webp",
-      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vV2l0Y2hfb25fdGhlX0hvbHlfTmlnaHRfV2l0Y2hfUmVjb3Jkcy5qc29u/1/"
     }
   ],
   "titles": [
+    {
+      "id": "melty_blood_type_lumina_piece_in_paradise",
+      "title": "Melty Blood: Type Lumina Piece in Paradise",
+      "original_title": "",
+      "alt_titles": [],
+      "authors": [
+        "Type-Moon"
+      ],
+      "artists": [
+        "metalog"
+      ],
+      "cover": "assets/covers/melty_blood_type_lumina_piece_in_paradise.webp",
+      "category": "series",
+      "latest_chapter_number": "024.7",
+      "latest_chapter_title": "",
+      "released_at": 1796388120,
+      "released_display": "December 4, 2026",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWVsdHlfQmxvb2RfVHlwZV9MdW1pbmFfUGllY2VfaW5fUGFyYWRpc2UuanNvbg/",
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWVsdHlfQmxvb2RfVHlwZV9MdW1pbmFfUGllY2VfaW5fUGFyYWRpc2UuanNvbg/024.7/"
+    },
     {
       "id": "fategrand_order_epic_of_remnant_shinjuku",
       "title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
@@ -460,26 +480,6 @@
       "released_display": "January 5, 2026",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGltb3VzYS5qc29u/",
       "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGltb3VzYS5qc29u/045/"
-    },
-    {
-      "id": "melty_blood_type_lumina_piece_in_paradise",
-      "title": "Melty Blood: Type Lumina Piece in Paradise",
-      "original_title": "",
-      "alt_titles": [],
-      "authors": [
-        "Type-Moon"
-      ],
-      "artists": [
-        "metalog"
-      ],
-      "cover": "assets/covers/melty_blood_type_lumina_piece_in_paradise.webp",
-      "category": "series",
-      "latest_chapter_number": "024.5",
-      "latest_chapter_title": "",
-      "released_at": 1766144100,
-      "released_display": "December 19, 2025",
-      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWVsdHlfQmxvb2RfVHlwZV9MdW1pbmFfUGllY2VfaW5fUGFyYWRpc2UuanNvbg/",
-      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWVsdHlfQmxvb2RfVHlwZV9MdW1pbmFfUGllY2VfaW5fUGFyYWRpc2UuanNvbg/024.5/"
     },
     {
       "id": "melty_blood_back_alley_nightmare",
