@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796396252,
+  "generated_at": 1796402754,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -282,7 +282,7 @@
       "series_id": "fategrand_order_epic_of_remnant_seraph",
       "chapter": "38.1",
       "stage": "Quality Checking",
-      "stage_key": "QC_MERGE",
+      "stage_key": "QC",
       "since": "December 4, 2026",
       "cover": "assets/covers/fategrand_order_epic_of_remnant_seraph.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/"
