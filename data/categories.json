@@ -50,7 +50,8 @@
     "beyond_the_cosmos": "oneshot",
     "left_hand_0": "doujin",
     "tale_of_the_25th": "doujin",
-    "witch_on_the_holy_night_oneshots": "oneshot"
+    "witch_on_the_holy_night_oneshots": "oneshot",
+    "witch_effect": "oneshot"
   },
   "categories": {
     "series": [
@@ -87,26 +88,27 @@
       "avalon_tale"
     ],
     "oneshot": [
-      "fateunlimited_codes_illyas_melancholy",
-      "passionate_and_hopeful_taiga_sensei",
-      "fatezero_kotomine",
-      "fatezero_kiritsugu",
+      "beyond_the_cosmos",
+      "cempasúchil",
       "fate_samurai_remnant_prologue",
-      "hazakura_romantic",
-      "witch_on_the_holy_night_oneshots",
-      "the_man_known_as_tsukiji_tobimaru",
-      "morning_scenery",
       "fategrand_order_christopher_columbus_interlude_him",
+      "fategrand_order_dobrynya_nikitichs_interlude_cooking_nikitich",
+      "fategrand_order_edward_teachs_interlude_a_mans_battle",
+      "fategrand_order_in_search_of_the_perfect_wine_and_pickles_pairing",
       "fategrand_order_kamas_interlude_lovedepravity_is_ever_by_your_side",
       "fategrand_order_penthesileas_interlude_the_phantom_of_troia",
-      "fategrand_order_edward_teachs_interlude_a_mans_battle",
-      "fategrand_order_dobrynya_nikitichs_interlude_cooking_nikitich",
       "fategrand_order_qin_shi_huangs_interlude_the_melancholy_of_a_ruler",
       "fategrand_order_saber_wars_ii_side_story_jane_ishtar",
-      "fategrand_order_in_search_of_the_perfect_wine_and_pickles_pairing",
+      "fateunlimited_codes_illyas_melancholy",
+      "fatezero_kiritsugu",
+      "fatezero_kotomine",
+      "hazakura_romantic",
+      "morning_scenery",
+      "passionate_and_hopeful_taiga_sensei",
+      "the_man_known_as_tsukiji_tobimaru",
       "tomoes_way_of_the_gamer",
-      "cempasúchil",
-      "beyond_the_cosmos"
+      "witch_effect",
+      "witch_on_the_holy_night_oneshots"
     ],
     "doujin": [
       "tale_of_the_25th",

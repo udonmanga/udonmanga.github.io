@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796396249,
+  "generated_at": 1796517239,
   "site": {
     "name": "UMD Translations",
     "subtitle": "Translations of Type-Moon Works",
@@ -11,6 +11,17 @@
     "reddit_url": "https://www.reddit.com/user/UdonSamurai/"
   },
   "latest_releases": [
+    {
+      "series_id": "witch_effect",
+      "series_title": "Witch Effect",
+      "chapter_number": "001",
+      "chapter_label": "Chapter 1",
+      "chapter_title": "",
+      "released_at": 1796517180,
+      "released_display": "December 6, 2026",
+      "cover": "assets/covers/witch_effect.webp",
+      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vV2l0Y2hfRWZmZWN0Lmpzb24/001/"
+    },
     {
       "series_id": "melty_blood_type_lumina_piece_in_paradise",
       "series_title": "Melty Blood: Type Lumina Piece in Paradise",
@@ -109,20 +120,27 @@
       "released_display": "November 5, 2026",
       "cover": "assets/covers/fatekaleid_liner_prisma_illya_3rei.webp",
       "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZWthbGVpZF9saW5lcl9QUklTTUFfSUxMWUFfM3JlaS5qc29u/078/"
-    },
-    {
-      "series_id": "fategrand_order_turas_réalta_",
-      "series_title": "Fate/Grand Order -turas réalta-",
-      "chapter_number": "099",
-      "chapter_label": "Chapters 99–100",
-      "chapter_title": "",
-      "released_at": 1793618580,
-      "released_display": "November 2, 2026",
-      "cover": "assets/covers/fategrand_order_turas_réalta_.webp",
-      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX3R1cmFzX3LDqWFsdGFfLmpzb24/099/"
     }
   ],
   "titles": [
+    {
+      "id": "witch_effect",
+      "title": "Witch Effect",
+      "original_title": "",
+      "alt_titles": [],
+      "authors": [
+        "Type-Moon"
+      ],
+      "artists": [],
+      "cover": "assets/covers/witch_effect.webp",
+      "category": "oneshot",
+      "latest_chapter_number": "001",
+      "latest_chapter_title": "",
+      "released_at": 1796517180,
+      "released_display": "December 6, 2026",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vV2l0Y2hfRWZmZWN0Lmpzb24/",
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vV2l0Y2hfRWZmZWN0Lmpzb24/001/"
+    },
     {
       "id": "melty_blood_type_lumina_piece_in_paradise",
       "title": "Melty Blood: Type Lumina Piece in Paradise",
