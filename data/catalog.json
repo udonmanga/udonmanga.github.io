@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796517239,
+  "generated_at": 1796556156,
   "site": {
     "name": "UMD Translations",
     "subtitle": "Translations of Type-Moon Works",
@@ -11,6 +11,17 @@
     "reddit_url": "https://www.reddit.com/user/UdonSamurai/"
   },
   "latest_releases": [
+    {
+      "series_id": "a_story_of_what_comes_next",
+      "series_title": "A Story of What Comes Next",
+      "chapter_number": "001",
+      "chapter_label": "Chapter 1",
+      "chapter_title": "",
+      "released_at": 1796556120,
+      "released_display": "December 6, 2026",
+      "cover": "assets/covers/a_story_of_what_comes_next.webp",
+      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vQV9TdG9yeV9vZl9XaGF0X0NvbWVzX05leHQuanNvbg/001/"
+    },
     {
       "series_id": "witch_effect",
       "series_title": "Witch Effect",
@@ -109,20 +120,27 @@
       "released_display": "November 7, 2026",
       "cover": "assets/covers/fategrand_order_mortalisstella_.webp",
       "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX21vcnRhbGlzc3RlbGxhXy5qc29u/026.1/"
-    },
-    {
-      "series_id": "fatekaleid_liner_prisma_illya_3rei",
-      "series_title": "Fate/kaleid liner PRISMA ILLYA 3rei!",
-      "chapter_number": "078",
-      "chapter_label": "Chapter 78",
-      "chapter_title": "The Key Maidens",
-      "released_at": 1793871420,
-      "released_display": "November 5, 2026",
-      "cover": "assets/covers/fatekaleid_liner_prisma_illya_3rei.webp",
-      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZWthbGVpZF9saW5lcl9QUklTTUFfSUxMWUFfM3JlaS5qc29u/078/"
     }
   ],
   "titles": [
+    {
+      "id": "a_story_of_what_comes_next",
+      "title": "A Story of What Comes Next",
+      "original_title": "",
+      "alt_titles": [],
+      "authors": [
+        "Type-Moon"
+      ],
+      "artists": [],
+      "cover": "assets/covers/a_story_of_what_comes_next.webp",
+      "category": "oneshot",
+      "latest_chapter_number": "001",
+      "latest_chapter_title": "",
+      "released_at": 1796556120,
+      "released_display": "December 6, 2026",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vQV9TdG9yeV9vZl9XaGF0X0NvbWVzX05leHQuanNvbg/",
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vQV9TdG9yeV9vZl9XaGF0X0NvbWVzX05leHQuanNvbg/001/"
+    },
     {
       "id": "witch_effect",
       "title": "Witch Effect",

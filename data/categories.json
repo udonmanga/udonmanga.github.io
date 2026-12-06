@@ -51,7 +51,8 @@
     "left_hand_0": "doujin",
     "tale_of_the_25th": "doujin",
     "witch_on_the_holy_night_oneshots": "oneshot",
-    "witch_effect": "oneshot"
+    "witch_effect": "oneshot",
+    "a_story_of_what_comes_next": "oneshot"
   },
   "categories": {
     "series": [
@@ -88,6 +89,7 @@
       "avalon_tale"
     ],
     "oneshot": [
+      "a_story_of_what_comes_next",
       "beyond_the_cosmos",
       "cempasúchil",
       "fate_samurai_remnant_prologue",
