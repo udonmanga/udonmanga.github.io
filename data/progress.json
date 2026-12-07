@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796557554,
+  "generated_at": 1796640355,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -259,9 +259,9 @@
       "series_title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
       "series_id": "fategrand_order_epic_of_remnant_shinjuku",
       "chapter": "30.2",
-      "stage": "Typesetting",
-      "stage_key": "TS",
-      "since": "November 22, 2026",
+      "stage": "Quality Checking",
+      "stage_key": "QC",
+      "since": "December 7, 2026",
       "cover": "assets/covers/fategrand_order_epic_of_remnant_shinjuku.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/"
     },
@@ -436,7 +436,7 @@
       "series_id": "mahoyodna1",
       "chapter": "8",
       "stage": "Quality Checking",
-      "stage_key": "QC_MERGE",
+      "stage_key": "QC",
       "since": "December 5, 2026",
       "cover": "assets/covers/witch_on_the_holy_night_comic_anthology_dna_1.webp",
       "cubari_series_url": ""
