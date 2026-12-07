@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796643955,
+  "generated_at": 1796661953,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -160,9 +160,9 @@
       "series_title": "Fate/stay night: Heaven's Feel",
       "series_id": "fatestay_night_heavens_feel",
       "chapter": "117",
-      "stage": "Proofreading",
-      "stage_key": "PR_MERGE",
-      "since": "November 26, 2026",
+      "stage": "Typesetting",
+      "stage_key": "TS",
+      "since": "December 8, 2026",
       "cover": "assets/covers/fatestay_night_heavens_feel.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfSGVhdmVuc19GZWVsLmpzb24/"
     },
@@ -238,8 +238,8 @@
       "series_id": "fategrand_order_turas_réalta_",
       "chapter": "107",
       "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "November 29, 2026",
+      "stage_key": "PR_MERGE",
+      "since": "December 8, 2026",
       "cover": "assets/covers/fategrand_order_turas_réalta_.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX3R1cmFzX3LDqWFsdGFfLmpzb24/"
     },
@@ -776,9 +776,9 @@
       "series_title": "Fate/Grand Order COMIC à la carte PLUS! SP Showdown 2",
       "series_id": "fgoshowdown2",
       "chapter": "5",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "",
+      "stage": "Translation Checking",
+      "stage_key": "TLC",
+      "since": "December 8, 2026",
       "cover": "assets/covers/fgo_comic_a_la_carte_plus_sp_showdown_2.webp",
       "cubari_series_url": ""
     },
