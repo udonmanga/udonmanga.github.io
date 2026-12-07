@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796556156,
+  "generated_at": 1796641627,
   "site": {
     "name": "UMD Translations",
     "subtitle": "Translations of Type-Moon Works",
@@ -11,6 +11,17 @@
     "reddit_url": "https://www.reddit.com/user/UdonSamurai/"
   },
   "latest_releases": [
+    {
+      "series_id": "roaring_under_that_banner",
+      "series_title": "Roaring Under That Banner",
+      "chapter_number": "001",
+      "chapter_label": "Chapter 1",
+      "chapter_title": "",
+      "released_at": 1796641560,
+      "released_display": "December 7, 2026",
+      "cover": "assets/covers/roaring_under_that_banner.webp",
+      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vUm9hcmluZ19VbmRlcl9UaGF0X0Jhbm5lci5qc29u/001/"
+    },
     {
       "series_id": "a_story_of_what_comes_next",
       "series_title": "A Story of What Comes Next",
@@ -109,20 +120,27 @@
       "released_display": "November 7, 2026",
       "cover": "assets/covers/the_case_files_of_lord_melloi_ii.webp",
       "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vVGhlX0Nhc2VfRmlsZXNfb2ZfTG9yZF9NZWxsb2lfSUkuanNvbg/069.2/"
-    },
-    {
-      "series_id": "fategrand_order_mortalisstella_",
-      "series_title": "Fate/Grand Order -mortalis:stella-",
-      "chapter_number": "026.1",
-      "chapter_label": "Chapter 26.1",
-      "chapter_title": "Beyond Good and Evil - Fragment Two (Part 1)",
-      "released_at": 1794010980,
-      "released_display": "November 7, 2026",
-      "cover": "assets/covers/fategrand_order_mortalisstella_.webp",
-      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX21vcnRhbGlzc3RlbGxhXy5qc29u/026.1/"
     }
   ],
   "titles": [
+    {
+      "id": "roaring_under_that_banner",
+      "title": "Roaring Under That Banner",
+      "original_title": "",
+      "alt_titles": [],
+      "authors": [
+        "Type-Moon"
+      ],
+      "artists": [],
+      "cover": "assets/covers/roaring_under_that_banner.webp",
+      "category": "oneshot",
+      "latest_chapter_number": "001",
+      "latest_chapter_title": "",
+      "released_at": 1796641560,
+      "released_display": "December 7, 2026",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vUm9hcmluZ19VbmRlcl9UaGF0X0Jhbm5lci5qc29u/",
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vUm9hcmluZ19VbmRlcl9UaGF0X0Jhbm5lci5qc29u/001/"
+    },
     {
       "id": "a_story_of_what_comes_next",
       "title": "A Story of What Comes Next",
@@ -1226,6 +1244,22 @@
       "released_display": "January 17, 2022",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vVHN1a2loaW1lX0FfcGllY2Vfb2ZfYmx1ZV9nbGFzc19tb29uX0NvbWljX0FudGhvbG9neS5qc29u/",
       "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vVHN1a2loaW1lX0FfcGllY2Vfb2ZfYmx1ZV9nbGFzc19tb29uX0NvbWljX0FudGhvbG9neS5qc29u/13/"
+    },
+    {
+      "id": "mahoyo_dna_1",
+      "title": "Mahoyo DNA 1",
+      "original_title": "",
+      "alt_titles": [],
+      "authors": [],
+      "artists": [],
+      "cover": "assets/placeholder-cover.svg",
+      "category": "series",
+      "latest_chapter_number": "",
+      "latest_chapter_title": "",
+      "released_at": 0,
+      "released_display": "",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWFob3lvX0ROQV8xLmpzb24/",
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWFob3lvX0ROQV8xLmpzb24/"
     }
   ]
 }
