@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796679955,
+  "generated_at": 1796683554,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -336,8 +336,8 @@
       "series_title": "Fate/Samurai Remnant",
       "series_id": "fatesamurai_remnant",
       "chapter": "5.1",
-      "stage": "Proofreading",
-      "stage_key": "PR_MERGE",
+      "stage": "Typesetting",
+      "stage_key": "TS",
       "since": "December 8, 2026",
       "cover": "assets/covers/fatesamurai_remnant.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVNhbXVyYWlfUmVtbmFudC5qc29u/"
