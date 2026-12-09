@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796823958,
+  "generated_at": 1796827554,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -215,8 +215,8 @@
       "series_title": "Fate/Grand Order -turas réalta-",
       "series_id": "fategrand_order_turas_réalta_",
       "chapter": "105",
-      "stage": "Proofreading",
-      "stage_key": "PR_MERGE",
+      "stage": "Typesetting",
+      "stage_key": "TS",
       "since": "December 9, 2026",
       "cover": "assets/covers/fategrand_order_turas_réalta_.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX3R1cmFzX3LDqWFsdGFfLmpzb24/"
