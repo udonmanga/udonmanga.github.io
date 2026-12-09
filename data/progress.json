@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796784354,
+  "generated_at": 1796823426,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -216,8 +216,8 @@
       "series_id": "fategrand_order_turas_réalta_",
       "chapter": "105",
       "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "November 25, 2026",
+      "stage_key": "PR_MERGE",
+      "since": "December 9, 2026",
       "cover": "assets/covers/fategrand_order_turas_réalta_.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX3R1cmFzX3LDqWFsdGFfLmpzb24/"
     },
@@ -766,8 +766,8 @@
       "series_id": "fgoshowdown2",
       "chapter": "3",
       "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "October 18, 2026",
+      "stage_key": "PR_MERGE",
+      "since": "December 9, 2026",
       "cover": "assets/covers/fgo_comic_a_la_carte_plus_sp_showdown_2.webp",
       "cubari_series_url": ""
     },

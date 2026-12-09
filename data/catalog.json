@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796641627,
+  "generated_at": 1796823423,
   "site": {
     "name": "UMD Translations",
     "subtitle": "Translations of Type-Moon Works",
@@ -11,6 +11,17 @@
     "reddit_url": "https://www.reddit.com/user/UdonSamurai/"
   },
   "latest_releases": [
+    {
+      "series_id": "fategrand_order_liminal_hourlilith",
+      "series_title": "Fate/Grand Order: Liminal Hour/Lilith",
+      "chapter_number": "001",
+      "chapter_label": "Chapter 1",
+      "chapter_title": "",
+      "released_at": 1796823360,
+      "released_display": "December 9, 2026",
+      "cover": "assets/covers/fategrand_order_liminal_hourlilith.webp",
+      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0xpbWluYWxfSG91ckxpbGl0aC5qc29u/001/"
+    },
     {
       "series_id": "roaring_under_that_banner",
       "series_title": "Roaring Under That Banner",
@@ -109,20 +120,27 @@
       "released_display": "November 11, 2026",
       "cover": "assets/covers/witch_on_the_holy_night_witch_records.webp",
       "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vV2l0Y2hfb25fdGhlX0hvbHlfTmlnaHRfV2l0Y2hfUmVjb3Jkcy5qc29u/4/"
-    },
-    {
-      "series_id": "the_case_files_of_lord_melloi_ii",
-      "series_title": "The Case Files of Lord Melloi II",
-      "chapter_number": "069.2",
-      "chapter_label": "Chapter 69.2",
-      "chapter_title": "",
-      "released_at": 1794014820,
-      "released_display": "November 7, 2026",
-      "cover": "assets/covers/the_case_files_of_lord_melloi_ii.webp",
-      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vVGhlX0Nhc2VfRmlsZXNfb2ZfTG9yZF9NZWxsb2lfSUkuanNvbg/069.2/"
     }
   ],
   "titles": [
+    {
+      "id": "fategrand_order_liminal_hourlilith",
+      "title": "Fate/Grand Order: Liminal Hour/Lilith",
+      "original_title": "",
+      "alt_titles": [],
+      "authors": [
+        "Type-Moon"
+      ],
+      "artists": [],
+      "cover": "assets/covers/fategrand_order_liminal_hourlilith.webp",
+      "category": "oneshot",
+      "latest_chapter_number": "001",
+      "latest_chapter_title": "",
+      "released_at": 1796823360,
+      "released_display": "December 9, 2026",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0xpbWluYWxfSG91ckxpbGl0aC5qc29u/",
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0xpbWluYWxfSG91ckxpbGl0aC5qc29u/001/"
+    },
     {
       "id": "roaring_under_that_banner",
       "title": "Roaring Under That Banner",
