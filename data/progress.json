@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796726757,
+  "generated_at": 1796784354,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -240,6 +240,17 @@
       "stage": "Typesetting",
       "stage_key": "TS",
       "since": "December 8, 2026",
+      "cover": "assets/covers/fategrand_order_turas_réalta_.webp",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX3R1cmFzX3LDqWFsdGFfLmpzb24/"
+    },
+    {
+      "sheet_series": "Turas Realta",
+      "series_title": "Fate/Grand Order -turas réalta-",
+      "series_id": "fategrand_order_turas_réalta_",
+      "chapter": "108",
+      "stage": "Translating",
+      "stage_key": "TL",
+      "since": "December 9, 2026",
       "cover": "assets/covers/fategrand_order_turas_réalta_.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX3R1cmFzX3LDqWFsdGFfLmpzb24/"
     },
@@ -1062,9 +1073,9 @@
       "series_title": "Lunar Legend Tsukihime",
       "series_id": "tsukihime",
       "chapter": "24",
-      "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "",
+      "stage": "Typesetting",
+      "stage_key": "TS",
+      "since": "December 9, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },
