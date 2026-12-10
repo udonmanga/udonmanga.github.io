@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796827554,
+  "generated_at": 1796874354,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -281,9 +281,9 @@
       "series_title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
       "series_id": "fategrand_order_epic_of_remnant_shinjuku",
       "chapter": "30.3",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "November 27, 2026",
+      "stage": "Translation Checking",
+      "stage_key": "TLC",
+      "since": "December 10, 2026",
       "cover": "assets/covers/fategrand_order_epic_of_remnant_shinjuku.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/"
     },
@@ -777,8 +777,8 @@
       "series_id": "fgoshowdown2",
       "chapter": "4",
       "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "November 4, 2026",
+      "stage_key": "PR_MERGE",
+      "since": "December 10, 2026",
       "cover": "assets/covers/fgo_comic_a_la_carte_plus_sp_showdown_2.webp",
       "cubari_series_url": ""
     },
@@ -1337,9 +1337,9 @@
       "series_title": "Lunar Legend Tsukihime",
       "series_id": "tsukihime",
       "chapter": "48",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "",
+      "stage": "Translation Checking",
+      "stage_key": "TLC",
+      "since": "December 10, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },
