@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796823608,
+  "generated_at": 1796988345,
   "site": {
     "name": "UMD Translations",
     "subtitle": "Translations of Type-Moon Works",
@@ -11,6 +11,17 @@
     "reddit_url": "https://www.reddit.com/user/UdonSamurai/"
   },
   "latest_releases": [
+    {
+      "series_id": "merry_christmas_santa_nero_returns_fate_extra_record_edition",
+      "series_title": "Merry Christmas! Santa Nero Returns! ~Fate Extra Record Edition~",
+      "chapter_number": "001",
+      "chapter_label": "Chapter 1",
+      "chapter_title": "",
+      "released_at": 1796988300,
+      "released_display": "December 11, 2026",
+      "cover": "assets/covers/merry_christmas_santa_nero_returns_fate_extra_record_edition.webp",
+      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWVycnlfQ2hyaXN0bWFzX1NhbnRhX05lcm9fUmV0dXJuc19GYXRlX0V4dHJhX1JlY29yZF9FZGl0aW9uLmpzb24/001/"
+    },
     {
       "series_id": "fategrand_order_liminal_hourlilith",
       "series_title": "Liminal Hour/Lilith",
@@ -109,20 +120,27 @@
       "released_display": "November 12, 2026",
       "cover": "assets/covers/fatestay_night_heavens_feel.webp",
       "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfSGVhdmVuc19GZWVsLmpzb24/114/"
-    },
-    {
-      "series_id": "witch_on_the_holy_night_witch_records",
-      "series_title": "Witch on the Holy Night: Witch Records",
-      "chapter_number": "4",
-      "chapter_label": "Chapter 4",
-      "chapter_title": "Honeyed Days",
-      "released_at": 1794401220,
-      "released_display": "November 11, 2026",
-      "cover": "assets/covers/witch_on_the_holy_night_witch_records.webp",
-      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vV2l0Y2hfb25fdGhlX0hvbHlfTmlnaHRfV2l0Y2hfUmVjb3Jkcy5qc29u/4/"
     }
   ],
   "titles": [
+    {
+      "id": "merry_christmas_santa_nero_returns_fate_extra_record_edition",
+      "title": "Merry Christmas! Santa Nero Returns! ~Fate Extra Record Edition~",
+      "original_title": "",
+      "alt_titles": [],
+      "authors": [
+        "Type-Moon"
+      ],
+      "artists": [],
+      "cover": "assets/covers/merry_christmas_santa_nero_returns_fate_extra_record_edition.webp",
+      "category": "oneshot",
+      "latest_chapter_number": "001",
+      "latest_chapter_title": "",
+      "released_at": 1796988300,
+      "released_display": "December 11, 2026",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWVycnlfQ2hyaXN0bWFzX1NhbnRhX05lcm9fUmV0dXJuc19GYXRlX0V4dHJhX1JlY29yZF9FZGl0aW9uLmpzb24/",
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWVycnlfQ2hyaXN0bWFzX1NhbnRhX05lcm9fUmV0dXJuc19GYXRlX0V4dHJhX1JlY29yZF9FZGl0aW9uLmpzb24/001/"
+    },
     {
       "id": "fategrand_order_liminal_hourlilith",
       "title": "Liminal Hour/Lilith",

@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796874354,
+  "generated_at": 1796988348,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -765,9 +765,9 @@
       "series_title": "Fate/Grand Order COMIC à la carte PLUS! SP Showdown 2",
       "series_id": "fgoshowdown2",
       "chapter": "3",
-      "stage": "Proofreading",
-      "stage_key": "PR_MERGE",
-      "since": "December 9, 2026",
+      "stage": "Typesetting",
+      "stage_key": "TS",
+      "since": "December 11, 2026",
       "cover": "assets/covers/fgo_comic_a_la_carte_plus_sp_showdown_2.webp",
       "cubari_series_url": ""
     },
@@ -776,9 +776,9 @@
       "series_title": "Fate/Grand Order COMIC à la carte PLUS! SP Showdown 2",
       "series_id": "fgoshowdown2",
       "chapter": "4",
-      "stage": "Proofreading",
-      "stage_key": "PR_MERGE",
-      "since": "December 10, 2026",
+      "stage": "Typesetting",
+      "stage_key": "TS",
+      "since": "December 11, 2026",
       "cover": "assets/covers/fgo_comic_a_la_carte_plus_sp_showdown_2.webp",
       "cubari_series_url": ""
     },
