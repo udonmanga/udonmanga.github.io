@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796989554,
+  "generated_at": 1797034892,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -282,25 +282,14 @@
       "series_id": "fategrand_order_epic_of_remnant_shinjuku",
       "chapter": "30.3",
       "stage": "Translation Checking",
-      "stage_key": "TLC",
-      "since": "December 10, 2026",
+      "stage_key": "TL_MERGE",
+      "since": "December 12, 2026",
       "cover": "assets/covers/fategrand_order_epic_of_remnant_shinjuku.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/"
     },
     {
       "sheet_series": "Seraph",
-      "series_title": "Fate/Grand Order -Epic of Remnant- SE.RA.PH",
-      "series_id": "fategrand_order_epic_of_remnant_seraph",
-      "chapter": "38.1",
-      "stage": "Quality Checking",
-      "stage_key": "QC",
-      "since": "December 4, 2026",
-      "cover": "assets/covers/fategrand_order_epic_of_remnant_seraph.webp",
-      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/"
-    },
-    {
-      "sheet_series": "Seraph",
-      "series_title": "Fate/Grand Order -Epic of Remnant- SE.RA.PH",
+      "series_title": "Fate/Grand Order -Epic of Remnant- SE,RA.PH",
       "series_id": "fategrand_order_epic_of_remnant_seraph",
       "chapter": "38.2",
       "stage": "Translating",
@@ -1084,9 +1073,9 @@
       "series_title": "Lunar Legend Tsukihime",
       "series_id": "tsukihime",
       "chapter": "25",
-      "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "",
+      "stage": "Typesetting",
+      "stage_key": "TS",
+      "since": "December 12, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },

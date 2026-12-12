@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796988345,
+  "generated_at": 1797034889,
   "site": {
     "name": "UMD Translations",
     "subtitle": "Translations of Type-Moon Works",
@@ -11,6 +11,17 @@
     "reddit_url": "https://www.reddit.com/user/UdonSamurai/"
   },
   "latest_releases": [
+    {
+      "series_id": "fategrand_order_epic_of_remnant_seraph",
+      "series_title": "Fate/Grand Order -Epic of Remnant- SE,RA.PH",
+      "chapter_number": "038.1",
+      "chapter_label": "Chapter 38.1",
+      "chapter_title": "Curtainfall 3 (Part 1)",
+      "released_at": 1797034860,
+      "released_display": "December 12, 2026",
+      "cover": "assets/covers/fategrand_order_epic_of_remnant_seraph.webp",
+      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/038.1/"
+    },
     {
       "series_id": "merry_christmas_santa_nero_returns_fate_extra_record_edition",
       "series_title": "Merry Christmas! Santa Nero Returns! ~Fate Extra Record Edition~",
@@ -109,20 +120,29 @@
       "released_display": "November 16, 2026",
       "cover": "assets/covers/witch_on_the_holy_night_witch_records.webp",
       "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vV2l0Y2hfb25fdGhlX0hvbHlfTmlnaHRfV2l0Y2hfUmVjb3Jkcy5qc29u/5/"
-    },
-    {
-      "series_id": "fatestay_night_heavens_feel",
-      "series_title": "Fate/stay night: Heaven's Feel",
-      "chapter_number": "114",
-      "chapter_label": "Chapter 114",
-      "chapter_title": "Day 11 - Bad News (3)",
-      "released_at": 1794480960,
-      "released_display": "November 12, 2026",
-      "cover": "assets/covers/fatestay_night_heavens_feel.webp",
-      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfSGVhdmVuc19GZWVsLmpzb24/114/"
     }
   ],
   "titles": [
+    {
+      "id": "fategrand_order_epic_of_remnant_seraph",
+      "title": "Fate/Grand Order -Epic of Remnant- SE,RA.PH",
+      "original_title": "",
+      "alt_titles": [],
+      "authors": [
+        "Type-Moon"
+      ],
+      "artists": [
+        "Nishide Kengorou"
+      ],
+      "cover": "assets/covers/fategrand_order_epic_of_remnant_seraph.webp",
+      "category": "series",
+      "latest_chapter_number": "038.1",
+      "latest_chapter_title": "Curtainfall 3 (Part 1)",
+      "released_at": 1797034860,
+      "released_display": "December 12, 2026",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/",
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/038.1/"
+    },
     {
       "id": "merry_christmas_santa_nero_returns_fate_extra_record_edition",
       "title": "Merry Christmas! Santa Nero Returns! ~Fate Extra Record Edition~",
@@ -469,26 +489,6 @@
       "released_display": "August 14, 2026",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTGVmdF9IYW5kXzAuanNvbg/",
       "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTGVmdF9IYW5kXzAuanNvbg/001/"
-    },
-    {
-      "id": "fategrand_order_epic_of_remnant_seraph",
-      "title": "Fate/Grand Order -Epic of Remnant- SE.RA.PH",
-      "original_title": "",
-      "alt_titles": [],
-      "authors": [
-        "Type-Moon"
-      ],
-      "artists": [
-        "Nishide Kengorou"
-      ],
-      "cover": "assets/covers/fategrand_order_epic_of_remnant_seraph.webp",
-      "category": "series",
-      "latest_chapter_number": "037.2",
-      "latest_chapter_title": "Curtainfall 2 (Part 2)",
-      "released_at": 1784974380,
-      "released_display": "July 25, 2026",
-      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/",
-      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/037.2/"
     },
     {
       "id": "fatestrange_fake",
