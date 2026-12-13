@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797097557,
+  "generated_at": 1797137156,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -227,8 +227,8 @@
       "series_id": "fategrand_order_turas_réalta_",
       "chapter": "106",
       "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "November 29, 2026",
+      "stage_key": "PR_MERGE",
+      "since": "December 13, 2026",
       "cover": "assets/covers/fategrand_order_turas_réalta_.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX3R1cmFzX3LDqWFsdGFfLmpzb24/"
     },
