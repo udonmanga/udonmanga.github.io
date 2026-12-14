@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797140757,
+  "generated_at": 1797252355,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -292,9 +292,9 @@
       "series_title": "Fate/Grand Order -Epic of Remnant- SE,RA.PH",
       "series_id": "fategrand_order_epic_of_remnant_seraph",
       "chapter": "38.2",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "December 1, 2026",
+      "stage": "Translation Checking",
+      "stage_key": "TLC",
+      "since": "December 14, 2026",
       "cover": "assets/covers/fategrand_order_epic_of_remnant_seraph.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/"
     },
@@ -1326,9 +1326,9 @@
       "series_title": "Lunar Legend Tsukihime",
       "series_id": "tsukihime",
       "chapter": "48",
-      "stage": "Translation Checking",
-      "stage_key": "TLC",
-      "since": "December 10, 2026",
+      "stage": "Proofreading",
+      "stage_key": "PR",
+      "since": "December 14, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },
