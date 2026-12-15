@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797277555,
+  "generated_at": 1797324355,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -295,6 +295,17 @@
       "stage": "Translation Checking",
       "stage_key": "TLC",
       "since": "December 14, 2026",
+      "cover": "assets/covers/fategrand_order_epic_of_remnant_seraph.webp",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/"
+    },
+    {
+      "sheet_series": "Seraph",
+      "series_title": "Fate/Grand Order -Epic of Remnant- SE,RA.PH",
+      "series_id": "fategrand_order_epic_of_remnant_seraph",
+      "chapter": "38.3",
+      "stage": "Translating",
+      "stage_key": "TL",
+      "since": "December 15, 2026",
       "cover": "assets/covers/fategrand_order_epic_of_remnant_seraph.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/"
     },
