@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797444617,
+  "generated_at": 1797641520,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -293,8 +293,8 @@
       "series_id": "fategrand_order_epic_of_remnant_seraph",
       "chapter": "38.2",
       "stage": "Translation Checking",
-      "stage_key": "TLC",
-      "since": "December 14, 2026",
+      "stage_key": "TL_MERGE",
+      "since": "December 19, 2026",
       "cover": "assets/covers/fategrand_order_epic_of_remnant_seraph.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TRVJBUEguanNvbg/"
     },
@@ -852,40 +852,7 @@
       "sheet_series": "Redline",
       "series_title": "Fate/Type Redline",
       "series_id": "fatetype_redline",
-      "chapter": "25.1",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "December 17, 2026",
-      "cover": "assets/covers/fatetype_redline.webp",
-      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/"
-    },
-    {
-      "sheet_series": "Redline",
-      "series_title": "Fate/Type Redline",
-      "series_id": "fatetype_redline",
-      "chapter": "25.2",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "December 17, 2026",
-      "cover": "assets/covers/fatetype_redline.webp",
-      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/"
-    },
-    {
-      "sheet_series": "Redline",
-      "series_title": "Fate/Type Redline",
-      "series_id": "fatetype_redline",
-      "chapter": "25.3",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "December 17, 2026",
-      "cover": "assets/covers/fatetype_redline.webp",
-      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/"
-    },
-    {
-      "sheet_series": "Redline",
-      "series_title": "Fate/Type Redline",
-      "series_id": "fatetype_redline",
-      "chapter": "25.4",
+      "chapter": "25",
       "stage": "Translating",
       "stage_key": "TL",
       "since": "December 17, 2026",
@@ -1206,8 +1173,8 @@
       "series_id": "tsukihime",
       "chapter": "28",
       "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "",
+      "stage_key": "PR_MERGE",
+      "since": "December 17, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },
@@ -1216,9 +1183,9 @@
       "series_title": "Lunar Legend Tsukihime",
       "series_id": "tsukihime",
       "chapter": "29",
-      "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "",
+      "stage": "Typesetting",
+      "stage_key": "TS",
+      "since": "December 18, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },
