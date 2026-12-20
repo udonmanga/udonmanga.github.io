@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797665061,
+  "generated_at": 1797737714,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -1172,9 +1172,9 @@
       "series_title": "Lunar Legend Tsukihime",
       "series_id": "tsukihime",
       "chapter": "28",
-      "stage": "Proofreading",
-      "stage_key": "PR_MERGE",
-      "since": "December 17, 2026",
+      "stage": "Typesetting",
+      "stage_key": "TS",
+      "since": "December 20, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },
@@ -1403,9 +1403,9 @@
       "series_title": "Lunar Legend Tsukihime",
       "series_id": "tsukihime",
       "chapter": "49",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "",
+      "stage": "Translation Checking",
+      "stage_key": "TLC",
+      "since": "December 20, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },
