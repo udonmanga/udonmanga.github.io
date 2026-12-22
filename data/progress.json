@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797739671,
+  "generated_at": 1797933020,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -798,9 +798,9 @@
       "series_title": "Fate/Grand Order COMIC à la carte PLUS! SP Showdown 2",
       "series_id": "fgoshowdown2",
       "chapter": "6",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "",
+      "stage": "Translation Checking",
+      "stage_key": "TLC",
+      "since": "December 22, 2026",
       "cover": "assets/covers/fgo_comic_a_la_carte_plus_sp_showdown_2.webp",
       "cubari_series_url": ""
     },
@@ -1403,9 +1403,9 @@
       "series_title": "Lunar Legend Tsukihime",
       "series_id": "tsukihime",
       "chapter": "49",
-      "stage": "Translation Checking",
-      "stage_key": "TLC",
-      "since": "December 20, 2026",
+      "stage": "Proofreading",
+      "stage_key": "PR",
+      "since": "December 21, 2026",
       "cover": "assets/covers/lunar_legend_tsukihime.webp",
       "cubari_series_url": ""
     },
