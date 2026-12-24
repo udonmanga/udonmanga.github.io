@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797034889,
+  "generated_at": 1798083206,
   "site": {
     "name": "UMD Translations",
     "subtitle": "Translations of Type-Moon Works",
@@ -11,6 +11,17 @@
     "reddit_url": "https://www.reddit.com/user/UdonSamurai/"
   },
   "latest_releases": [
+    {
+      "series_id": "fategrand_order_epic_of_remnant_shinjuku",
+      "series_title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
+      "chapter_number": "030.2",
+      "chapter_label": "Chapter 30.2",
+      "chapter_title": "",
+      "released_at": 1798083180,
+      "released_display": "December 24, 2026",
+      "cover": "assets/covers/fategrand_order_epic_of_remnant_shinjuku.webp",
+      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/030.2/"
+    },
     {
       "series_id": "fategrand_order_epic_of_remnant_seraph",
       "series_title": "Fate/Grand Order -Epic of Remnant- SE,RA.PH",
@@ -109,20 +120,29 @@
       "released_display": "November 23, 2026",
       "cover": "assets/covers/the_case_files_of_lord_melloi_ii.webp",
       "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vVGhlX0Nhc2VfRmlsZXNfb2ZfTG9yZF9NZWxsb2lfSUkuanNvbg/070.1/"
-    },
-    {
-      "series_id": "witch_on_the_holy_night_witch_records",
-      "series_title": "Witch on the Holy Night: Witch Records",
-      "chapter_number": "5",
-      "chapter_label": "Chapters 5–7",
-      "chapter_title": "",
-      "released_at": 1794780180,
-      "released_display": "November 16, 2026",
-      "cover": "assets/covers/witch_on_the_holy_night_witch_records.webp",
-      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vV2l0Y2hfb25fdGhlX0hvbHlfTmlnaHRfV2l0Y2hfUmVjb3Jkcy5qc29u/5/"
     }
   ],
   "titles": [
+    {
+      "id": "fategrand_order_epic_of_remnant_shinjuku",
+      "title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
+      "original_title": "",
+      "alt_titles": [],
+      "authors": [
+        "Type-Moon"
+      ],
+      "artists": [
+        "Sasaki Shounen"
+      ],
+      "cover": "assets/covers/fategrand_order_epic_of_remnant_shinjuku.webp",
+      "category": "series",
+      "latest_chapter_number": "030.2",
+      "latest_chapter_title": "",
+      "released_at": 1798083180,
+      "released_display": "December 24, 2026",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/",
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/030.2/"
+    },
     {
       "id": "fategrand_order_epic_of_remnant_seraph",
       "title": "Fate/Grand Order -Epic of Remnant- SE,RA.PH",
@@ -252,26 +272,6 @@
       "released_display": "December 4, 2026",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWVsdHlfQmxvb2RfVHlwZV9MdW1pbmFfUGllY2VfaW5fUGFyYWRpc2UuanNvbg/",
       "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vTWVsdHlfQmxvb2RfVHlwZV9MdW1pbmFfUGllY2VfaW5fUGFyYWRpc2UuanNvbg/024.7/"
-    },
-    {
-      "id": "fategrand_order_epic_of_remnant_shinjuku",
-      "title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
-      "original_title": "",
-      "alt_titles": [],
-      "authors": [
-        "Type-Moon"
-      ],
-      "artists": [
-        "Sasaki Shounen"
-      ],
-      "cover": "assets/covers/fategrand_order_epic_of_remnant_shinjuku.webp",
-      "category": "series",
-      "latest_chapter_number": "030.1",
-      "latest_chapter_title": "",
-      "released_at": 1796384700,
-      "released_display": "December 4, 2026",
-      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/",
-      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/030.1/"
     },
     {
       "id": "the_case_files_of_lord_melloi_ii",
@@ -544,12 +544,12 @@
       ],
       "cover": "assets/covers/fatetype_redline.webp",
       "category": "series",
-      "latest_chapter_number": "022.2",
+      "latest_chapter_number": "021",
       "latest_chapter_title": "",
       "released_at": 1777005665,
       "released_display": "April 24, 2026",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/",
-      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/022.2/"
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/021/"
     },
     {
       "id": "fategrand_order_epic_of_remnant_shimousa",
