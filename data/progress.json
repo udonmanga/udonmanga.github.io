@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798130562,
+  "generated_at": 1798144961,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -273,6 +273,17 @@
       "stage": "Typesetting",
       "stage_key": "TS",
       "since": "December 16, 2026",
+      "cover": "assets/covers/fategrand_order_epic_of_remnant_shinjuku.webp",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/"
+    },
+    {
+      "sheet_series": "Shinjuku",
+      "series_title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
+      "series_id": "fategrand_order_epic_of_remnant_shinjuku",
+      "chapter": "30.4",
+      "stage": "Translating",
+      "stage_key": "TL",
+      "since": "December 25, 2026",
       "cover": "assets/covers/fategrand_order_epic_of_remnant_shinjuku.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/"
     },
