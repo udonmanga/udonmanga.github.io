@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798083206,
+  "generated_at": 1798343546,
   "site": {
     "name": "UMD Translations",
     "subtitle": "Translations of Type-Moon Works",
@@ -11,6 +11,17 @@
     "reddit_url": "https://www.reddit.com/user/UdonSamurai/"
   },
   "latest_releases": [
+    {
+      "series_id": "fatestay_night_heavens_feel",
+      "series_title": "Fate/stay night: Heaven's Feel",
+      "chapter_number": "115",
+      "chapter_label": "Chapter 115",
+      "chapter_title": "Day 11 - Sisters (1)",
+      "released_at": 1798343520,
+      "released_display": "December 27, 2026",
+      "cover": "assets/covers/fatestay_night_heavens_feel.webp",
+      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfSGVhdmVuc19GZWVsLmpzb24/115/"
+    },
     {
       "series_id": "fategrand_order_epic_of_remnant_shinjuku",
       "series_title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
@@ -109,20 +120,29 @@
       "released_display": "December 4, 2026",
       "cover": "assets/covers/fategrand_order_epic_of_remnant_shinjuku.webp",
       "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZUdyYW5kX09yZGVyX0VwaWNfb2ZfUmVtbmFudF9TaGluanVrdS5qc29u/030.1/"
-    },
-    {
-      "series_id": "the_case_files_of_lord_melloi_ii",
-      "series_title": "The Case Files of Lord Melloi II",
-      "chapter_number": "070.1",
-      "chapter_label": "Chapter 70.1",
-      "chapter_title": "",
-      "released_at": 1795398900,
-      "released_display": "November 23, 2026",
-      "cover": "assets/covers/the_case_files_of_lord_melloi_ii.webp",
-      "cubari_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vVGhlX0Nhc2VfRmlsZXNfb2ZfTG9yZF9NZWxsb2lfSUkuanNvbg/070.1/"
     }
   ],
   "titles": [
+    {
+      "id": "fatestay_night_heavens_feel",
+      "title": "Fate/stay night: Heaven's Feel",
+      "original_title": "",
+      "alt_titles": [],
+      "authors": [
+        "Type-Moon"
+      ],
+      "artists": [
+        "Task Ohna"
+      ],
+      "cover": "assets/covers/fatestay_night_heavens_feel.webp",
+      "category": "series",
+      "latest_chapter_number": "115",
+      "latest_chapter_title": "Day 11 - Sisters (1)",
+      "released_at": 1798343520,
+      "released_display": "December 27, 2026",
+      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfSGVhdmVuc19GZWVsLmpzb24/",
+      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfSGVhdmVuc19GZWVsLmpzb24/115/"
+    },
     {
       "id": "fategrand_order_epic_of_remnant_shinjuku",
       "title": "Fate/Grand Order -Epic of Remnant- Shinjuku",
@@ -312,26 +332,6 @@
       "released_display": "November 16, 2026",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vV2l0Y2hfb25fdGhlX0hvbHlfTmlnaHRfV2l0Y2hfUmVjb3Jkcy5qc29u/",
       "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vV2l0Y2hfb25fdGhlX0hvbHlfTmlnaHRfV2l0Y2hfUmVjb3Jkcy5qc29u/7/"
-    },
-    {
-      "id": "fatestay_night_heavens_feel",
-      "title": "Fate/stay night: Heaven's Feel",
-      "original_title": "",
-      "alt_titles": [],
-      "authors": [
-        "Type-Moon"
-      ],
-      "artists": [
-        "Task Ohna"
-      ],
-      "cover": "assets/covers/fatestay_night_heavens_feel.webp",
-      "category": "series",
-      "latest_chapter_number": "114",
-      "latest_chapter_title": "Day 11 - Bad News (3)",
-      "released_at": 1794480960,
-      "released_display": "November 12, 2026",
-      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfSGVhdmVuc19GZWVsLmpzb24/",
-      "cubari_latest_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfSGVhdmVuc19GZWVsLmpzb24/114/"
     },
     {
       "id": "fategrand_order_mortalisstella_",
