@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798310562,
+  "generated_at": 1798339361,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -39,9 +39,9 @@
       "series_title": "Fate/stay night: Unlimited Blade Works",
       "series_id": "fatestay_night_unlimited_blade_works",
       "chapter": "35",
-      "stage": "Typesetting",
-      "stage_key": "TS",
-      "since": "September 26, 2026",
+      "stage": "Quality Checking",
+      "stage_key": "QC",
+      "since": "December 27, 2026",
       "cover": "assets/covers/fatestay_night_unlimited_blade_works.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfVW5saW1pdGVkX0JsYWRlX1dvcmtzLmpzb24/"
     },
