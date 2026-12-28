@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798362571,
+  "generated_at": 1798425993,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -842,9 +842,9 @@
       "series_title": "Fate/Type Redline",
       "series_id": "fatetype_redline",
       "chapter": "24",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "December 16, 2026",
+      "stage": "Proofreading",
+      "stage_key": "PR",
+      "since": "December 28, 2026",
       "cover": "assets/covers/fatetype_redline.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/"
     },
