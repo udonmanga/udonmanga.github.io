@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798425993,
+  "generated_at": 1798433194,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -130,17 +130,6 @@
       "stage": "Translating",
       "stage_key": "TL",
       "since": "November 27, 2026",
-      "cover": "assets/covers/fatestay_night_unlimited_blade_works.webp",
-      "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfVW5saW1pdGVkX0JsYWRlX1dvcmtzLmpzb24/"
-    },
-    {
-      "sheet_series": "Unlimited Blade Works",
-      "series_title": "Fate/stay night: Unlimited Blade Works",
-      "series_id": "fatestay_night_unlimited_blade_works",
-      "chapter": "41.2",
-      "stage": "Translating",
-      "stage_key": "TL",
-      "since": "December 25, 2026",
       "cover": "assets/covers/fatestay_night_unlimited_blade_works.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZXN0YXlfbmlnaHRfVW5saW1pdGVkX0JsYWRlX1dvcmtzLmpzb24/"
     },
@@ -854,8 +843,8 @@
       "series_id": "fatetype_redline",
       "chapter": "25",
       "stage": "Translation Checking",
-      "stage_key": "TLC",
-      "since": "December 23, 2026",
+      "stage_key": "TL_MERGE",
+      "since": "December 28, 2026",
       "cover": "assets/covers/fatetype_redline.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/"
     },
@@ -865,8 +854,8 @@
       "series_id": "fatetype_redline",
       "chapter": "26",
       "stage": "Translation Checking",
-      "stage_key": "TLC",
-      "since": "December 23, 2026",
+      "stage_key": "TL_MERGE",
+      "since": "December 28, 2026",
       "cover": "assets/covers/fatetype_redline.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/"
     },
