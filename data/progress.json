@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798443995,
+  "generated_at": 1798634794,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -842,9 +842,9 @@
       "series_title": "Fate/Type Redline",
       "series_id": "fatetype_redline",
       "chapter": "25",
-      "stage": "Translation Checking",
-      "stage_key": "TL_MERGE",
-      "since": "December 28, 2026",
+      "stage": "Proofreading",
+      "stage_key": "PR",
+      "since": "December 30, 2026",
       "cover": "assets/covers/fatetype_redline.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/"
     },
@@ -853,9 +853,9 @@
       "series_title": "Fate/Type Redline",
       "series_id": "fatetype_redline",
       "chapter": "26",
-      "stage": "Translation Checking",
-      "stage_key": "TL_MERGE",
-      "since": "December 28, 2026",
+      "stage": "Proofreading",
+      "stage_key": "PR",
+      "since": "December 30, 2026",
       "cover": "assets/covers/fatetype_redline.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/"
     },
