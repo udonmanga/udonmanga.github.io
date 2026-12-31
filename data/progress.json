@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798634794,
+  "generated_at": 1798739194,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -864,9 +864,9 @@
       "series_title": "Fate/Type Redline",
       "series_id": "fatetype_redline",
       "chapter": "27.1",
-      "stage": "Typesetting",
-      "stage_key": "TS",
-      "since": "December 26, 2026",
+      "stage": "Quality Checking",
+      "stage_key": "QC_MERGE",
+      "since": "January 1, 2027",
       "cover": "assets/covers/fatetype_redline.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/"
     },
