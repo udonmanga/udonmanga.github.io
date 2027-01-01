@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "aozaki_touko",
+      "title": "Aozaki Touko",
+      "cover": "assets/covers/hub_fgo_aozaki_touko.webp",
+      "links": [
+        {
+          "label": "Profile",
+          "url": "https://www.reddit.com/r/grandorder/comments/1yy8tjk/aozaki_touko_profile/"
+        },
+        {
+          "label": "Lines",
+          "url": "https://www.reddit.com/r/grandorder/comments/1yykz3i/aozaki_touko_lines/"
+        }
+      ]
+    },
+    {
       "id": "tamamo_aria",
       "title": "Tamamo Aria",
       "cover": "assets/covers/hub_fgo_tamamo_aria.webp",
