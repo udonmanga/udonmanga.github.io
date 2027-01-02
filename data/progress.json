@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798799756,
+  "generated_at": 1798878956,
   "items": [
     {
       "sheet_series": "Case Files",
@@ -765,9 +765,9 @@
       "series_title": "Fate/Grand Order COMIC à la carte PLUS! SP Showdown 2",
       "series_id": "fgoshowdown2",
       "chapter": "5",
-      "stage": "Translation Checking",
-      "stage_key": "TLC",
-      "since": "December 8, 2026",
+      "stage": "Proofreading",
+      "stage_key": "PR",
+      "since": "January 2, 2027",
       "cover": "assets/covers/fgo_comic_a_la_carte_plus_sp_showdown_2.webp",
       "cubari_series_url": ""
     },
@@ -777,8 +777,8 @@
       "series_id": "fgoshowdown2",
       "chapter": "6",
       "stage": "Translation Checking",
-      "stage_key": "TLC",
-      "since": "December 22, 2026",
+      "stage_key": "TL_MERGE",
+      "since": "January 2, 2027",
       "cover": "assets/covers/fgo_comic_a_la_carte_plus_sp_showdown_2.webp",
       "cubari_series_url": ""
     },
@@ -798,9 +798,9 @@
       "series_title": "Fate/Type Redline",
       "series_id": "fatetype_redline",
       "chapter": "22",
-      "stage": "Proofreading",
-      "stage_key": "PR",
-      "since": "December 19, 2026",
+      "stage": "Typesetting",
+      "stage_key": "TS",
+      "since": "January 2, 2027",
       "cover": "assets/covers/fatetype_redline.webp",
       "cubari_series_url": "https://cubari.moe/read/gist/cmF3L3lrMTUxMi9VTUQtQ3ViYXJpL21haW4vRmF0ZVR5cGVfUmVkbGluZS5qc29u/"
     },
